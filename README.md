@@ -52,6 +52,7 @@ To run UI repositories locally, please follow the guide [here](https://piramal-s
 | ECD-UI | [ECD-UI](https://github.com/PSMRI/ECD-UI) | AMRIT UI module for Early Childhood Development (ECD) application. This module works along with ECD-API microservice. | 4209 |
 | Helpline1097-UI | [Helpline1097-UI](https://github.com/PSMRI/Helpline1097-UI) | AMRIT UI module for running 1097 health information helpline. This module works along with Helpline1097-API microservice. | 4210 |
 | Helpline104-UI | [Helpline104-UI](https://github.com/PSMRI/Helpline104-UI) | AMRIT UI module for running 104 health information helpline. This module works along with Helpline104-API microservice. | 4211 |
+| TBMJA-Clinician-UI | [TBMJA-Clinician-UI](https://github.com/PSMRI/TBMJA-Clinician-UI) | AMRIT UI module for Clinical Specialists in the TB Mukt Jan Abhiyan (TBMJA) programme to review referred beneficiaries, read their chest X-rays and record a clinical assessment. This module works along with TBMJA-API microservice. | 4200 |
 
 Note: These ports should be used when running the services in a local development environment.
 
@@ -77,6 +78,7 @@ To run API repositories locally, please follow the guide [here](https://piramal-
 | FHIR-API | [FHIR-API](https://github.com/PSMRI/FHIR-API) | Service that implements FHIR standard for healthcare information exchange between various systems that are used by clinicians and organisations | 8093 |
 | Identity-API | [Identity-API](https://github.com/PSMRI/Identity-API) | Identity API is a microservice that is used for the creation and management of beneficiaries. | 8094 |
 | Identity-1097-API | [Identity-1097-API](https://github.com/PSMRI/Identity-API) | Identity-1097 API is a microservice that is used for the creation and management of beneficiaries (1097 Identity Profile). Runs as a separate instance of Identity-API. | 8095 |
+| TBMJA-API | [TBMJA-API](https://github.com/PSMRI/TBMJA-API) | AMRIT API microservice for the TB Mukt Jan Abhiyan (TBMJA) Clinical Specialist web module. Lists TB screening beneficiaries with unclear results for review by a Clinical Specialist, shows their X-ray and NAAT results, records the clinical assessment and drives the assessment dashboard. | 8098 |
 | Consent-API | [Consent-API](https://github.com/PSMRI/Consent-API) | AMRIT Consent Management microservice: records, verifies and audits patient consent under the DPDP Act 2023, including notices, OTP and evidence capture, a preference centre, withdrawals and time-limited doctor access grants. | 8100 |
 
 Note: These ports should be used when running the services in a local development environment.
